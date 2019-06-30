@@ -12,6 +12,6 @@ Siga os cursos abaixo após a formação de Python na lista de favoritos do Goog
 Sites importantes<br>
 
 [Biopython](pyscience-brasil.wikidot.com/module:biopython
-) Biblioteca Python para Bioinformática.
+) - Biblioteca Python para Bioinformática.
 
 
