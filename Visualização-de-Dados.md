@@ -10,4 +10,5 @@
 
 **Bibliotecas de visualização**
 
-[Matiplotlib](https://matplotlib.org/3.1.1/tutorials/index.html) - Biblioteca de Visualização.
+[Matiplotlib](https://matplotlib.org/3.1.1/tutorials/index.html) - Biblioteca de Visualização.<br>
+[PyViz](https://pyviz.org/) - Biblioteca de Visualização.<br>
