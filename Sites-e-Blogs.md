@@ -6,3 +6,5 @@ Sites e Blogs sobre Python
 [Python Brasil](https://2019.pythonbrasil.org.br/)<br>
 
 [Python.org.br](https://wiki.python.org.br/PythonBrasil)<br>
+
+[Regexpal](https://www.regexpal.com/) - Ajuda com expressões regulares <br>
