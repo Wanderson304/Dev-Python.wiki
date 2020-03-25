@@ -5,4 +5,5 @@
 
 [Programação funcional com Python](http://pythonclub.com.br/progrmacao-funcional-com-python-0.html) <br>
 [Python Funcional](https://github.com/dunossauro/python-funcional) <br>
+[Funções em Python](https://www.devmedia.com.br/funcoes-em-python/37340) <br>
 
