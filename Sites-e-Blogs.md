@@ -7,4 +7,6 @@ Sites e Blogs sobre Python
 
 [Python.org.br](https://wiki.python.org.br/PythonBrasil)<br>
 
+[Cadernoscicomp](http://cadernoscicomp.com.br/) <br>
+
 [Regexpal](https://www.regexpal.com/) - Ajuda com expressões regulares <br>
