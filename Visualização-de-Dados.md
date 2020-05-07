@@ -7,6 +7,7 @@
 
 **Treinamentos**
 
+[Pandas](https://github.com/abhat222/Pandas/blob/master/pandas.ipynb) <br>
 [Matplotlib checkpoint](https://github.com/abhat222/Data-Visualization/blob/master/.ipynb_checkpoints/Matplotlib-checkpoint.ipynb) <br>
 
 **Artigos**
