@@ -2,3 +2,14 @@
 **Jupyter notebooks**
 
 [Dicas com comandos básicos Jupyter](https://www.kaggle.com/c/serpro-iris/discussion/92907) <br>
+
+
+**Comandos** <br>
+
+Em comando - l (Adiciona número de linhas a nota) <br>
+Em editor - Esc (Alterna para o modo comando) <br>
+Em editor - Ctrl + Enter (Executa a nota atual) <br>
+Em comando - Alt + Enter (Executa a nota atual e cria outra abaixo) <br>
+Em comando - DD (Excluí uma nota antes) <br>
+Em comando - A (Adiciona  uma nota antes) <br>
+Em comando - (Use as setas para cima e para baixo para navegar entre as notas) <br>
