@@ -6,7 +6,7 @@
 
 **Comandos** <br>
 
-Em comando - l (Adiciona número de linhas a nota) <br>
+Em comando - Letra L (Adiciona número de linhas a nota) <br>
 Em editor - Esc (Alterna para o modo comando) <br>
 Em editor - Ctrl + Enter (Executa a nota atual) <br>
 Em comando - Alt + Enter (Executa a nota atual e cria outra abaixo) <br>
