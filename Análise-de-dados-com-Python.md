@@ -5,6 +5,14 @@
 
 [1 - Análise de dados em Python - LABHacker](https://www.youtube.com/watch?v=wiMVpFfxA0w&list=PLqiFjCF_dtcymXtdjwAP4s7tRoW4CYwnH)<br>
 
+**Outros**
+
+[Visualizando Dados do Coronavírus (COVID19) com Python.](https://www.youtube.com/watch?v=Xk0zHZBa7LM) <br>
+[Prevendo a demanda de alugueis de bicicletas com Machine Learning.](https://www.youtube.com/watch?v=m8FrAx42okI) <br>
+[Agrupamento de Clientes com Machine Learning (Scripts para Download)](https://www.youtube.com/watch?v=JgGVHAHkxKU) <br>
+[Árvores de Decisão com Python. Aprenda Passo a Passo!](https://www.youtube.com/watch?v=9VqZQ3WPUxc) <br>
+[O que são Pipelines e Para que serve isso? (Automatize suas etapas de Machine Learning)](https://www.youtube.com/watch?v=V4svMrIjp7s) <br>
+
 **Finanças**
 
 [1 - Obtendo cotações do Yahoo Finance com GOOGLE COLAB](https://www.youtube.com/watch?v=7GGrt3-rRH8) <br>
@@ -21,5 +29,6 @@
 [12 - ACESSANDO DADOS DO INVESTING.COM COM PYTHON #2: Índices e Ações](https://youtu.be/Tv2-BGOLf9E) <br>
 [13 - CURVA DE JUROS COM PYTHON (PLOTLY) E DADOS DO INVESTING.COM](https://youtu.be/JmpZQAIDboo) <br>
 
+[Analisando Dados da Bolsa de Valores com Python](https://www.youtube.com/watch?v=UoB8w_RDXfM) <br>
 
 
