@@ -9,6 +9,8 @@
 
 [Pandas](https://github.com/abhat222/Pandas/blob/master/pandas.ipynb) <br>
 [Matplotlib checkpoint](https://github.com/abhat222/Data-Visualization/blob/master/.ipynb_checkpoints/Matplotlib-checkpoint.ipynb) <br>
+[Plotando Mapas Interativos com Python - (Visualize dados de Vendas por Região)](https://www.youtube.com/watch?v=EElW-W0GmrA) <br>
+[Visualizando Dados de Vendas com Python ( Scripts + Base de Dados para download )](https://www.youtube.com/watch?v=SmYl0Asr6lY) <br>
 
 **Artigos**
 
