@@ -14,7 +14,7 @@
 [5 - Backtesting com Pyfolio](https://youtu.be/d2qrsCfXung) <br>
 [6 - SIMULANDO CARTEIRAS ALEATÓRIAS DE AÇÕES](https://youtu.be/G2Tr2dcjR3U) <br>
 [7 - ANÁLISE ESTATÍSTICA DA QUEDA DE 12% DO IBOV](https://youtu.be/h4rDzDOoZPA) <br>
-[8 - Obtendo e trabalhando com dados dos balanços | Classificando empresas segundo a Magic Formula](https://youtu.be/e_ZRDG4F4ZA) <br>
+[8 - Trabalhando com dados dos balanços | Classificando empresas segundo a Magic Formula](https://youtu.be/e_ZRDG4F4ZA) <br>
 [9 - Obtendo Cotações de Empresas Brasileiras com PYTHON](https://youtu.be/kB4jCoVyLRI) <br>
 [10 - COMO ACESSAR A BASE DE DADOS DO BANCO CENTRAL DO BRASIL COM PYTHON](https://youtu.be/7rFsu48oBn8) <br>
 [11 - ACESSANDO DADOS DO INVESTING.COM COM PYTHON: Fundos de Investimento](https://youtu.be/PfLqj1UWafc) <br>
