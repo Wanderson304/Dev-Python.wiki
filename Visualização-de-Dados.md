@@ -2,6 +2,7 @@
 
 [Documentação](https://github.com/abhat222/Data-Visualization/blob/master/.ipynb_checkpoints/Matplotlib-checkpoint.ipynb) <br>
 
+[pandas](https://pandas.pydata.org/) - Biblioteca de Visualização <br>
 [Matiplotlib](https://matplotlib.org/3.1.1/tutorials/index.html) - Biblioteca de Visualização.<br>
 [PyViz](https://pyviz.org/) - Biblioteca de Visualização.<br>
 
