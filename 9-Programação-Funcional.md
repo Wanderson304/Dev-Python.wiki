@@ -7,7 +7,7 @@
 [Python Funcional](https://github.com/dunossauro/python-funcional) <br>
 [Funções em Python](https://www.devmedia.com.br/funcoes-em-python/37340) <br>
 [Quase um livro - Programação Funcional](https://dunossauro.github.io/python-funcional/) <br>
-[]() <br>
+[Programação Funcional em Python 3 de Forma Simples - Vinta Software](https://www.youtube.com/watch?v=jdYN2gtF2oA&t=27s) <br>
 []() <br>
 
 
