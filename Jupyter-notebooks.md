@@ -2,6 +2,7 @@
 **Jupyter notebooks**
 
 [Dicas com comandos básicos Jupyter](https://www.kaggle.com/c/serpro-iris/discussion/92907) <br>
+[Atalhos de teclados e alguns outros macetes do Jupyter Notebook](https://karloguidoni.com/til/cheatsheets/jupyter-notebook/) <br>
 
 **Comandos** <br>
 
