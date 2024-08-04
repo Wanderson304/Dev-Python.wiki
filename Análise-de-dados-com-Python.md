@@ -28,7 +28,7 @@
 [11 - ACESSANDO DADOS DO INVESTING.COM COM PYTHON: Fundos de Investimento](https://youtu.be/PfLqj1UWafc) <br>
 [12 - ACESSANDO DADOS DO INVESTING.COM COM PYTHON #2: Índices e Ações](https://youtu.be/Tv2-BGOLf9E) <br>
 [13 - CURVA DE JUROS COM PYTHON (PLOTLY) E DADOS DO INVESTING.COM](https://youtu.be/JmpZQAIDboo) <br>
-
 [Analisando Dados da Bolsa de Valores com Python](https://www.youtube.com/watch?v=UoB8w_RDXfM) <br>
 
+Siga para [Data Engineer/wiki/2.0-Python](https://github.com/Wanderson304/Data-Engineer/wiki/2.0-Python) <br>
 
