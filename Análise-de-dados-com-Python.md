@@ -7,7 +7,7 @@
 
 **Outros**
 
-[Visualizando Dados do Coronavírus (COVID19) com Python.](https://www.youtube.com/watch?v=Xk0zHZBa7LM) <br>
+[Python para Investimentos](https://www.youtube.com/playlist?list=PLCAhGm8nJ9CBn51o0x3j1p1LuMRqpeqCy) <br>
 [Prevendo a demanda de alugueis de bicicletas com Machine Learning.](https://www.youtube.com/watch?v=m8FrAx42okI) <br>
 [Agrupamento de Clientes com Machine Learning (Scripts para Download)](https://www.youtube.com/watch?v=JgGVHAHkxKU) <br>
 [Árvores de Decisão com Python. Aprenda Passo a Passo!](https://www.youtube.com/watch?v=9VqZQ3WPUxc) <br>
