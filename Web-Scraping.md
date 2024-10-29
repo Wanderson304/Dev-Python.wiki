@@ -23,7 +23,10 @@ Associado a [RPA](https://github.com/Wanderson304/RPA-Robotic-Process-Automation
 7 - [Mini curso de crewAI do zero ao seu primeiro Agent de I.A](https://www.youtube.com/watch?app=desktop&v=TgVUXL5-QSg) <br>
 7 - [Aprenda a criar agentes de IA com a CREW AI | IAs Generativas](https://www.youtube.com/watch?v=dRVCO4zFb0k) <br>
 7 - [CrewAI: Automatize Tarefas e Crie Equipes de IA no Colab](https://www.udemy.com/course/crewai-automacao-google-colab/?couponCode=ST8MT101424) <br>
-7 - []() <br>
+
+**Outros**
+
+[Find Selectors for elements in seconds | SelectorGadget Demo](https://www.youtube.com/watch?v=l9KInPM-jSs) <br>
 
 
 
