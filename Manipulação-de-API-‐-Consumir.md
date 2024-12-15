@@ -5,7 +5,7 @@ Associado a [Python/API RESTful FastAP](https://github.com/Wanderson304/Python-W
 Associado a [Python/Web-Scraping](https://github.com/Wanderson304/Python-Web-/wiki/Web-Scraping) <br>
 
 [Acessando uma API com Python](https://www.youtube.com/watch?v=d5iH4N1vHkQ) <br>
-[]() <br>
+[Gravando dados de uma API em um banco de dados com Python](https://www.youtube.com/watch?v=XiP2NExWBc0) <br>
 []() <br>
 []() <br>
 
