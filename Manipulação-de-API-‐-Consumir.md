@@ -6,8 +6,10 @@ Associado a [Python/Web-Scraping](https://github.com/Wanderson304/Python-Web-/wi
 
 [Acessando uma API com Python](https://www.youtube.com/watch?v=d5iH4N1vHkQ) <br>
 [Gravando dados de uma API em um banco de dados com Python](https://www.youtube.com/watch?v=XiP2NExWBc0) <br>
-[]() <br>
-[]() <br>
+[Python - Consumindo API com Mini-projeto 100% prático!](https://www.youtube.com/watch?v=NYwm_zX2FmY) <br>
+
+[Consumindo API com Python e consultando endereço pelo CEP](https://www.youtube.com/watch?v=SKlF2PmIkrU) <br>
+[Aprenda a consumir APIs com Python e Streamlit usando a biblioteca Requests](https://www.youtube.com/watch?v=bC_aA3Tshgs) <br>
 
 **Outros**
 
