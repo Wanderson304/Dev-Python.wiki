@@ -1,0 +1,15 @@
+**Manipulação de API**
+
+Associado a [Python/Web-Scraping](https://github.com/Wanderson304/Python-Web-/wiki/Web-Scraping) <br>
+Associado a [Python/API RESTful FastAP](https://github.com/Wanderson304/Python-Web-/wiki/1.1-API-RESTful-FastAPI) <br>
+Associado a [Python/Web-Scraping](https://github.com/Wanderson304/Python-Web-/wiki/Web-Scraping) <br>
+
+[Acessando uma API com Python](https://www.youtube.com/watch?v=d5iH4N1vHkQ) <br>
+[]() <br>
+[]() <br>
+[]() <br>
+
+**Outros**
+
+[Streaming de Dados - peformace](https://www.youtube.com/watch?v=PaUeW5a-PTs) <br>
+[Dicas de leitura de arquivos - Performance](https://www.udemy.com/course/curso-python-3-completo/learn/lecture/12366344#overview) <br>
